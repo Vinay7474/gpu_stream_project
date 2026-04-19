@@ -1,0 +1,20 @@
+# Build folder
+build/
+
+# Binaries
+*.out
+*.exe
+client_pipeline
+
+# Object files
+*.o
+
+# Logs
+*.log
+
+# Backup files
+*.savebuild/
+*.o
+*.out
+*.exe
+*.log
