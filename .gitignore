@@ -1,20 +1,8 @@
-# Build folder
+venv/
 build/
-
-# Binaries
-*.out
-*.exe
-client_pipeline
-
-# Object files
-*.o
-
-# Logs
-*.log
-
-# Backup files
-*.savebuild/
-*.o
-*.out
-*.exe
-*.log
+__pycache__/
+*.pyc
+python/build/
+python/__pycache__/
+*.egg-info/
+client/client_pipeline.cu.save

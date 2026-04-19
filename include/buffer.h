@@ -9,4 +9,7 @@ struct Buffer
     size_t size;    // buffer size (bytes)
 
     Buffer() : data(nullptr), size(0) {}
+
+    // ✅ Constructor (only ONE struct, not separate)
+    Buffer(char* d, size_t s) : data(d), size(s) {}
 };
